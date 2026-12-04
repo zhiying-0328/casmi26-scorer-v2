@@ -1,0 +1,22 @@
+{
+  "best_epoch": 37,
+  "best_score": 0.6993590684721719,
+  "select_metric": "mrr_np",
+  "completed_epochs": 40,
+  "time_budget_exhausted": false,
+  "best_record": {
+    "epoch": 37,
+    "loss": 1.2505794973373414,
+    "steps": 1000,
+    "lr": 1.9140791016787583e-05,
+    "seconds": 73.7,
+    "mrr": 0.7284287004338896,
+    "top1": 0.606,
+    "mrr_np": 0.6993590684721719,
+    "mrr_syn": 0.7574983323956073,
+    "mrr_tims_query": 0.7578939679594104,
+    "n_tims_query": 1028,
+    "mrr_isomer": 0.7249882604715414,
+    "val_seconds": 14.5
+  }
+}

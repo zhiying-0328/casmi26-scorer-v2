@@ -1,0 +1,22 @@
+{
+ "id": "zhiying328/casmi26-msv2-ablation",
+ "title": "casmi26-msv2-ablation",
+ "code_file": "notebook.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "metric/rdkit-2026-3-3-wheel"
+ ],
+ "competition_sources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "kernel_sources": [
+  "zhiying328/casmi26-msv2-prep"
+ ],
+ "model_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

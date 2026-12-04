@@ -1,0 +1,2 @@
+{"title": "casmi26-msv2-bundle", "id": "zhiying328/casmi26-msv2-bundle", "licenses": [{"name": "Apache 2.0"}],
+ "description": "scorer_v2 (A3) spectrum-structure contrastive scorer for CASMI26. Multi-scale sinusoidal m/z encoding, float32 peaks, timsTOF/NP-targeted sampling. Derived from sanpier/casmi-spectrum-model-v1 (Apache-2.0). Trained only on competition train.parquet."}
