@@ -19,3 +19,6 @@ access_token
 scorer_v2/kaggle_kernels/blend0512/
 # 打过补丁的 0.512 notebook 是生成物，用 make_blend_kernel.py 重新生成
 scorer_v2/kaggle_kernels/blend_*/notebook.ipynb
+# sanpier 的 0.531 notebook（版权不属于我们）由 make_531_kernel.py 自动拉取；生成的 notebook 也不入库
+scorer_v2/kaggle_kernels/src0531/
+scorer_v2/kaggle_kernels/c531_*/notebook.ipynb
